@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Random User Card</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <h1>Random User Card</h1>
+
+        <div class="controls">
+            <button id="loadBtn">Получить пользователя</button>
+
+            <select id="gender">
+                <option value="">Все</option>
+                <option value="male">Мужчина</option>
+                <option value="female">Женщина</option>
+            </select>
+
+            <button id="prevBtn">← Назад</button>
+            <button id="nextBtn">Вперёд →</button>
+        </div>
+
+        <p id="status"></p>
+
+        <div id="users" class="users"></div>
+
+    </div>
+
+    <!-- MODAL -->
+    <div id="modal" class="modal">
+        <div class="modal-content">
+            <button id="closeModal" class="close">×</button>
+            <div id="modalUser"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
